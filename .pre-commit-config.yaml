@@ -41,3 +41,5 @@ repos:
         language: system
         types_or: [python, pyi]
         args: [--fix, --show-fixes]
+- name: The PR Agent
+  uses: The-PR-Agent/pr-agent@v0.51.0
